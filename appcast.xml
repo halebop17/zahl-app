@@ -3,30 +3,21 @@
     <channel>
         <title>Zahl</title>
         <item>
-            <title>Zahl 1.6</title>
-            <pubDate>Fri, 04 Dec 2026 15:47:31 +0000</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+            <title>Zahl 1.6.1</title>
+            <pubDate>Sat, 05 Dec 2026 04:53:56 +0000</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<p>Zahl 1.6 understands more of what you type, and no longer shows a number when it only understood part of a line.</p>
-<h3>Money</h3>
+<p>Zahl 1.6.1 understands every example in the manual.</p>
 <ul>
-<li>Currencies carry through your math: $120 * 21 shows 2520 USD, and 1200 € + 19% shows 1428 EUR.</li>
-<li>Convert the result of any calculation: $120 * 21 in eur. Variables keep their currency too: write cost = 120 usd, then cost in eur.</li>
-<li>Rates over time: $120 a day for 3 weeks, or 50 per hour for 8 hours.</li>
-<li>$, €, £ and ¥ work before or after an amount.</li>
-<li>sum and average add up lines in the same currency and show the total in it, such as 1500 USD. An amount in a second currency is converted into the first.</li>
-</ul>
-<h3>Also new</h3>
-<ul>
-<li>Feet and inches together: 4 ft 3 in to cm. Pounds and ounces work the same way.</li>
-<li>Dates plus or minus time: today + 30 days, Jan 1 + 6 months.</li>
-<li>Start a line with a label and a colon, such as coffee: 4.50 or Total: sum.</li>
-<li>A line Zahl only partly understands now stays blank instead of showing a wrong number. Before, 120 usd * 21 showed 120.</li>
+<li>Words for math: 8 times 9, 100 divided by 4.</li>
+<li>The time between two dates: Mar 15 to Apr 30 in days.</li>
+<li>Business days added to a date: today + 5 business days. Before, this showed 5.</li>
+<li>Time zone abbreviations such as EST, PST, CET and JST: 14:30 EST in Berlin. You can write to instead of in: 9:00 am PST to Tokyo.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.6/Zahl-1.6.dmg" type="application/octet-stream" sparkle:edSignature="9JMh0IQOynKN/wFcxnyKwVmDaISpq89jcRAnHLPCHBEb1VqyyWQwtPgAQHmxNWp53p4bQvRbocfW54lLepp2Dw==" length="5067522"/>
+            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.6.1/Zahl-1.6.1.dmg" type="application/octet-stream" sparkle:edSignature="Gc8luVJWQeG1hp6fyu5nDUIWEciZxgrT9Aw/OHvRzR8S33dS7upb10wZmERKXO53v4SEWJ4IzNTD/qfuUzFnCg==" length="5068869"/>
         </item>
     </channel>
 </rss>

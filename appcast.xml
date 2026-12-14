@@ -3,21 +3,15 @@
     <channel>
         <title>Zahl</title>
         <item>
-            <title>Zahl 1.6.1</title>
-            <pubDate>Sat, 05 Dec 2026 04:53:56 +0000</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+            <title>Zahl 1.7</title>
+            <pubDate>Mon, 14 Dec 2026 04:27:58 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<p>Zahl 1.6.1 understands every example in the manual.</p>
-<ul>
-<li>Words for math: 8 times 9, 100 divided by 4.</li>
-<li>The time between two dates: Mar 15 to Apr 30 in days.</li>
-<li>Business days added to a date: today + 5 business days. Before, this showed 5.</li>
-<li>Time zone abbreviations such as EST, PST, CET and JST: 14:30 EST in Berlin. You can write to instead of in: 9:00 am PST to Tokyo.</li>
-</ul>
+<ul><li>Bug fixes release.</li></ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.6.1/Zahl-1.6.1.dmg" type="application/octet-stream" sparkle:edSignature="Gc8luVJWQeG1hp6fyu5nDUIWEciZxgrT9Aw/OHvRzR8S33dS7upb10wZmERKXO53v4SEWJ4IzNTD/qfuUzFnCg==" length="5068869"/>
+            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.7/Zahl-1.7.dmg" type="application/octet-stream" sparkle:edSignature="hI9T0k4ZCufWBUWAv/Kx2XmaLuZJG4hTxGkDeoj3R1k3pWyg2hSp7GV2FQ5Red3WDXD1tIp3DOGpULvgVMK/Aw==" length="5332374"/>
         </item>
     </channel>
 </rss>

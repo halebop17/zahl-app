@@ -3,15 +3,18 @@
     <channel>
         <title>Zahl</title>
         <item>
-            <title>Zahl 1.7</title>
-            <pubDate>Mon, 14 Dec 2026 04:27:58 +0000</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <title>Zahl 1.7.1</title>
+            <pubDate>Fri, 18 Dec 2026 16:24:55 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<ul><li>Bug fixes release.</li></ul>
+<ul>
+<li>Report a Problem… in the Help menu and a new Support tab in Settings send bug reports, ideas and questions, with screenshots if you like, straight to Monokern support.</li>
+<li>Help menu: Zahl Manual and What’s New in Zahl open the manual and the changelog on monokern.app.</li>
+</ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.7/Zahl-1.7.dmg" type="application/octet-stream" sparkle:edSignature="hI9T0k4ZCufWBUWAv/Kx2XmaLuZJG4hTxGkDeoj3R1k3pWyg2hSp7GV2FQ5Red3WDXD1tIp3DOGpULvgVMK/Aw==" length="5332374"/>
+            <enclosure url="https://github.com/halebop17/zahl-app/releases/download/v1.7.1/Zahl-1.7.1.dmg" type="application/octet-stream" sparkle:edSignature="ZvamuQBiVcociVLhMFnFoHI7dndcodOyZoua/cMvpAeXeAiFETVIFUwT1LN5tyK5bmA4IpFyvJvMOUjR+OxfBA==" length="5699655"/>
         </item>
     </channel>
 </rss>
